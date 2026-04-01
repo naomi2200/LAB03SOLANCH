@@ -1,0 +1,17 @@
+{% extends 'movies/base.html' %}
+{% block title %}{{ movie.titulo }} - Detalles{% endblock %}
+{% block content %}
+<div class="card mx-auto" style="max-width: 500px;">
+    {% if movie.imagen %}
+    <img src="{{ movie.imagen.url }}" class="card-img-top" alt="{{ movie.titulo }}" style="object-fit:cover;height:350px;">
+    {% endif %}
+    <div class="card-body">
+        <h2 class="card-title">{{ movie.titulo }}</h2>
+        <p class="card-text"><strong>Director:</strong> {{ movie.director }}</p>
+        <p class="card-text"><strong>Género:</strong> {{ movie.genero }}</p>
+        <p class="card-text"><strong>Año de estreno:</strong> {{ movie.estreno }}</p>
+        <p class="card-text"><strong>Rating:</strong> {{ movie.rating }}</p>
+        <a href="{% url 'movie_list' %}" class="btn btn-secondary mt-3">Volver a la lista</a>
+    </div>
+</div>
+{% endblock %}
