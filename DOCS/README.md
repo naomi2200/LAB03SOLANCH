@@ -1,20 +1,23 @@
+#  CINESPOILERS
 # Naomi Solanch Veliz Pie
-# CREACIÓN DEL REPOSITORIO
-
-En esta sección se detalla el proceso de configuración inicial del proyecto **CINESPOILERS**.
-
-## 1. Creación del Entorno Virtual e Instalación
-Se procedió a crear el entorno virtual (`.venv`) y a instalar las dependencias necesarias como Django.
-![Crear el entorno virtual](DOCS/image-1.png)
-
-## 2. Inicialización del Proyecto
-Uso del comando `django-admin startproject config .` para establecer la estructura base del servidor.
-![Inicialización del proyecto](DOCS/image-2.png)
-
-## 3. Panel de Administración
-Verificación del acceso al Administrador de Django para la gestión de datos.
-![Administrador inicio sesión](DOCS/image-4.png)
 
 
----
-*Documentación generada para el proyecto CINESPOILERS.*
+# 1. Creación del repositorio y estructura inicial en VS Code
+Se evidencia la creación del repositorio local y la organización inicial de carpetas y archivos del proyecto, incluyendo la carpeta `DOCS` y el archivo `README.md`.
+![Creación del repositorio en VS Code](DOCS/cap-1.png)
+# 2. Inicialización del proyecto con Django
+Se utilizó el comando `django-admin startproject config .` para generar la estructura base del servidor y archivos principales.
+![Inicialización del proyecto](DOCS/cap-2.png)
+
+# 3. Ejecución del proyecto
+Se ejecutó el servidor local mediante `python manage.py runserver`, verificando el correcto funcionamiento en el navegador.
+
+![Proyecto ejecutándose](DOCS/cap-3.png)
+
+# 4. Registro y visualización de películas en Django Admin
+Se muestra la lista de películas registradas en el panel de administración, evidenciando el correcto funcionamiento del modelo `Movie`.
+# Panel admin model
+![Admin](DOCS/cap-4.png)
+# Lista de movies
+![Lista de películas](DOCS/cap-5.png)
+
